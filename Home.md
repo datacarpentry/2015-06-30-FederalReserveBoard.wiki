@@ -4,7 +4,7 @@
 
 **June 30th - July 1st, 2015**
 
-<br>**Time:** 9:00am - 5:00pm
+<br>**Time:** 8:30am - 4:30pm
 
 Etherpad: [https://datacarpentry.etherpad.mozilla.org/69](https://datacarpentry.etherpad.mozilla.org/69)
 
