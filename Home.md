@@ -57,13 +57,13 @@ Any other logistics information - lunch, internet, etc will be included here.
 ### Day 1
 <table>
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
-<tr><td>9:00</td><td><a href=http://datacarpentry.github.io/2015-05-29-great-plains/spreadsheet-ecology/>Data organization in spreadsheets</a></td></tr>
+<tr><td>9:00</td><td>>Data organization in spreadsheets</td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td><a href=http://datacarpentry.github.io/2015-05-29-great-plains/OpenRefine-ecology/00-starting-with-OpenRefine.html>OpenRefine for data cleaning</a></td></tr>
+<tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td><a href=https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md>Getting started with SQL</a></td></tr>
+<tr><td>1:00</td><td>Getting started with SQL</td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td><a href=https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md>Manipulating data in SQL</a></td></tr>
+<tr><td>2:45</td><td>Manipulating data in SQL</td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
 
@@ -72,19 +72,19 @@ Any other logistics information - lunch, internet, etc will be included here.
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
 <tr><td>8:45</td><td>
 <ul>
-<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/01-intro-to-R.Rmd>Introduction to R and RStudio</a>
-<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/02-starting-with-data.Rmd>Starting with data</a>
-<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/03-data-frames.Rmd>Data frames</a>
+<li>Introduction to R and RStudio
+<li>Starting with data
+<li>Data frames
 </ul>
 </td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td>
 <ul>
-<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/04-manipulating-data.Rmd>Manipulating data</a>
-<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/07-dplyr.Rmd>Data manipulation in dplyr</a>
+<li>Manipulating data
+<li>Data manipulation in dplyr
 </ul>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td><li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/08-ggplot2.Rmd>Plotting with ggplot</a></td></tr>
+<tr><td>1:00</td><td><li>Plotting with ggplot</a></td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
 <tr><td>2:45</td><td>Data visualization in R and capstone</td></tr>
 <tr><td>3:30</td><td>Wrap up</td></tr>
