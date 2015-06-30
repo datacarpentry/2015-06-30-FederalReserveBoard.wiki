@@ -76,13 +76,13 @@ There's also a great TED talk by Hans Rosling on this dataset and some awesome s
 **Downloading the data**  
 Download the data for this workshop from [ ]( )  
 The data includes
-* Messy spreadsheet data - 
-* Messy data for cleaning - 
-* Clean data for R and SQL - 
+* Messy spreadsheet data - gapminder-messy.xls or gapminder-messy.xlsx
+* Messy data for cleaning in OpenRefine - gapminder-messy-openrefine.csv
+* Clean data for R and SQL - gapminder-FiveYearData.csv
 
 **Lesson materials**
 * [Spreadsheet lessons](http://tracykteal.github.io/gapminder-spreadsheet/)
-* [OpenRefine lessons]
+* [OpenRefine lessons](https://github.com/tracykteal/openrefine-gapminder/blob/gh-pages/00-starting-with-OpenRefine.md)
 * [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
 * [SQL lessons]
 
