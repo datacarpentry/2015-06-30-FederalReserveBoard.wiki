@@ -24,9 +24,9 @@ Data Carpentry's aim is to teach researchers basic concepts, skills, and tools f
 
 Our curriculum includes: [more detailed schedule](#schedule)
 * Day 1 morning: Data organization in spreadsheets and data cleaning with OpenRefine
-* Day 1 afternoon: Data management in SQL
-* Day 2 morning: Introduction to R
-* Day 2 afternoon: Data analysis and visualization in R
+* Day 1 afternoon: Introduction to R
+* Day 2 morning: Data analysis and visualization in R
+* Day 2 afternoon: Data management in SQL
 
 The concepts, skills, and tools we teach are domain-independent, but example problem cases and datasets will be taken from organismal and evolutionary biology, biodiversity science, ecology, and environmental science.
 
@@ -34,7 +34,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 ### <a name="team"></a>Planning team
 **Organizer:** Alice Allen
-**Instructors:** Mike Smorul (SESYNC)
+**Instructors:** Mike Smorul (SESYNC) and Tracy Teal (Data Carpentry)
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
@@ -42,7 +42,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 <br> **Requirements:** Participants must bring a laptop with a few specific software packages installed. If you will be travelling from out of town, you will need to make your own travel arrangements.
 <br> **Contact:** Please email <a href=mailto:tkteal@datacarpentry.org>tkteal@datacarpentry.org</a> for questions and information not covered here.
 <br> **Twitter:** @datacarpentry
-<br> **Registration:** Prior registration is required for attending this workshop and is through the conference web site.
+<br> **Registration:** Prior registration is required for attending this workshop
 
 ## <a name="logistics"></a>Logistics
 
@@ -105,11 +105,11 @@ Introduction to RStudio and R<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot for Plotting</a>
 </td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/10-control-flow.html>Control flow - if, else, while, for</a>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/13-wrap-up.html>Wrap up</a>
+<tr><td>10:45</td><td>Control flow, writing data and using plyr for subsetting<br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/10-control-flow.html>Control flow - if, else, while, for</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/13-wrap-up.html>Wrap up</a><br>
 </td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>SQL for data management
