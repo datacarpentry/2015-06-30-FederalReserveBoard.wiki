@@ -70,6 +70,9 @@ We'll work with this data as a spreadsheet and read it in to R and SQL. It is al
 [https://github.com/jennybc/gapminder](https://github.com/jennybc/gapminder)
 and there are some nice summary statistics and visualizations. 
 
+There's also a great TED talk by Hans Rosling on this dataset and some awesome statistics.  
+[http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en)
+
 **Downloading the data**  
 Download the data for this workshop from [ ]( )  
 The data includes
