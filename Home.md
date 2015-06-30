@@ -105,6 +105,7 @@ Introduction to RStudio and R<br>
 <tr><td>2:45</td><td>Data types in R<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/04-data-structures-part1.html>Data structures part 1</a><br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/05-data-structures-part2.html>Data structures part 2</a>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/06-data-subsetting.html>Data subsetting</a><br>
 </td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
@@ -112,8 +113,7 @@ Introduction to RStudio and R<br>
 ### Day 2
 <table>
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
-<tr><td>8:45</td><td>Subsetting, functions and plotting in R<br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/06-data-subsetting.html>Data subsetting</a><br>
+<tr><td>8:45</td><td>Functions and plotting in R<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot for Plotting</a>
 </td></tr>
