@@ -54,6 +54,23 @@ Any other logistics information - lunch, internet, etc will be included here.
 <a name="materials"></a>
 ###Schedule and Workshop Materials
 
+#### About the Data
+In this workshop, we will be using a subset of the Gapminder dataset [http://www.gapminder.org](http://www.gapminder.org). This is world wide statistical data collected and curated to allow for 
+a 'fact based worldview'. This data includes things like employment rates, birth rates, death rates, % of GDP that's Agriculture and many, many more data types. There are currently 519 overall, with time series for each. 
+
+In this workshop we're going to be focusing just on
+- Country
+- Continent
+- Year data was collected
+- Life expectancy at birth
+- Total population
+- per-capita GDP
+
+We'll work with this data as a spreadsheet and read it in to R and SQL. It is also available as an R package
+[https://github.com/jennybc/gapminder](https://github.com/jennybc/gapminder)
+and there are some nice summary statistics and visualizations. 
+
+
 ### Day 1
 <table>
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
@@ -61,18 +78,17 @@ Any other logistics information - lunch, internet, etc will be included here.
 <tr><td>10:15</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td>Getting started with SQL</td></tr>
+<tr><td>1:00</td><td>Introduction to RStudio and R</td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td>Manipulating data in SQL</td></tr>
+<tr><td>2:45</td><td>Data types in R</td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
 
 ### Day 2
 <table>
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
-<tr><td>8:45</td><td>
+<tr><td>8:45</td><td>Subsetting and functions in R</td></tr>
 <ul>
-<li>Introduction to R and RStudio
 <li>Starting with data
 <li>Data frames
 </ul>
@@ -80,7 +96,7 @@ Any other logistics information - lunch, internet, etc will be included here.
 <tr><td>10:15</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td>
 <ul>
-<li>Manipulating data
+<li>
 <li>Data manipulation in dplyr
 </ul>
 <tr><td>12:00</td><td>Lunch</td></tr>
@@ -96,17 +112,10 @@ Any other logistics information - lunch, internet, etc will be included here.
 
 ### <a name="setup"></a>Setup and Software Installation
 
-To participate in this Data Carpentry workshop, you will need working copies of the software described at the setup page. Please make sure to install everything (or at least to download the installers) before the start of your workshop. 
-
-Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software installed. 
+To participate in this Data Carpentry workshop, you will need working copies of the software described at the setup page. For this workshop, it will be in a computer lab and the software has already been installed. For information on what was installed and how to install it on different operating systems, information is here:
 
 [Setup Instructions](http://datacarpentry.github.io/2015-06-30-FederalReserveBoard/install.html)
 
 ### <a name="surveys"></a>Workshop surveys
 
-It's important for the instructors to know who the audience is for each workshop. To give us information about 
-the participants for the workshop, please fill out a brief pre-workshop survey before the workshop.
-
-[Pre-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_5nGPS50Jyrj2tlb)
-
-You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
+You will receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
