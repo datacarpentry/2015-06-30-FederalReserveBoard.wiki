@@ -104,7 +104,7 @@ Introduction to RStudio and R<br>
 <tr><td>2:30</td><td>Coffee</td></tr>
 <tr><td>2:45</td><td>Data types in R<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/04-data-structures-part1.html>Data structures part 1</a><br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/05-data-structures-part2.html>Data structures part 2</a>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/05-data-structures-part2.html>Data structures part 2</a><br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/06-data-subsetting.html>Data subsetting</a><br>
 </td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
