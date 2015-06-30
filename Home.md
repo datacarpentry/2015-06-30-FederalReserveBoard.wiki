@@ -12,6 +12,7 @@ Etherpad: [https://datacarpentry.etherpad.mozilla.org/69](https://datacarpentry.
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
    1.3 [Logistics](#logistics) <br>
+   1.4 [Data and Materials](#materials)<br>
    1.4 [Schedule](#schedule) <br>
 2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
@@ -50,7 +51,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 Any other logistics information - lunch, internet, etc will be included here. 
 
-<a name="schedule"></a>
+
 <a name="materials"></a>
 ###Schedule and Workshop Materials
 
@@ -74,7 +75,7 @@ There's also a great TED talk by Hans Rosling on this dataset and some awesome s
 [http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en)
 
 **Downloading the data**  
-Download the data for this workshop from [ ]( )  
+Download the data for this workshop from [https://www.dropbox.com/s/t6b8z6h0ib8uw02/gapminder.zip?dl=0](https://www.dropbox.com/s/t6b8z6h0ib8uw02/gapminder.zip?dl=0)  
 The data includes
 * Messy spreadsheet data - gapminder-messy.xls or gapminder-messy.xlsx
 * Messy data for cleaning in OpenRefine - gapminder-messy-openrefine.csv
@@ -86,6 +87,7 @@ The data includes
 * [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
 * [SQL lessons]
 
+<a name="schedule"></a>
 ### Day 1
 <table>
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
