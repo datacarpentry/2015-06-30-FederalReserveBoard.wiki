@@ -80,8 +80,8 @@ and there are some nice summary statistics and visualizations.
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>
 Introduction to RStudio and R
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html>RStudio Introduction</a>
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/02-project-intro.html>Setting up a project in RStudio</a>
+- <a href=http://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html>RStudio Introduction</a><br>
+- <a href=http://swcarpentry.github.io/r-novice-gapminder/02-project-intro.html>Setting up a project in RStudio</a><br>
 - <a href=http://swcarpentry.github.io/r-novice-gapminder/03-seeking-help.html>Getting help</a>
 </td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
