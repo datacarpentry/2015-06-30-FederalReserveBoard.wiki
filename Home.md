@@ -70,6 +70,10 @@ We'll work with this data as a spreadsheet and read it in to R and SQL. It is al
 [https://github.com/jennybc/gapminder](https://github.com/jennybc/gapminder)
 and there are some nice summary statistics and visualizations. 
 
+* [Spreadsheet lessons]
+* [OpenRefine lessons]
+* [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
+* [SQL lessons]
 
 ### Day 1
 <table>
@@ -79,36 +83,40 @@ and there are some nice summary statistics and visualizations.
 <tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>
-Introduction to RStudio and R
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html>RStudio Introduction</a><br>
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/02-project-intro.html>Setting up a project in RStudio</a><br>
-- <a href=http://swcarpentry.github.io/r-novice-gapminder/03-seeking-help.html>Getting help</a>
+Introduction to RStudio and R<br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/01-rstudio-intro.html>RStudio Introduction</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/02-project-intro.html>Setting up a project in RStudio</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/03-seeking-help.html>Getting help</a>
 </td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td>Data types in R</td></tr>
+<tr><td>2:45</td><td>Data types in R<br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/04-data-structures-part1.html>Data structures part 1</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/05-data-structures-part2.html>Data structures part 2</a>
+</td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
 
 ### Day 2
 <table>
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
-<tr><td>8:45</td><td>Subsetting and functions in R</td></tr>
-<ul>
-<li>Starting with data
-<li>Data frames
-</ul>
+<tr><td>8:45</td><td>Subsetting, functions and plotting in R<br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/06-data-subsetting.html>Data subsetting</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot for Plotting</a>
 </td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td>
-<ul>
-<li>
-<li>Data manipulation in dplyr
-</ul>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/10-control-flow.html>Control flow - if, else, while, for</a>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/13-wrap-up.html>Wrap up</a>
+</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td><li>Plotting with ggplot</a></td></tr>
+<tr><td>1:00</td><td>SQL for data management
+</td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td>Data visualization in R and capstone</td></tr>
-<tr><td>3:30</td><td>Wrap up</td></tr>
+<tr><td>3:00</td><td>SQL, R and capstone</td></tr>
+<tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
 
 #### Additional Materials
