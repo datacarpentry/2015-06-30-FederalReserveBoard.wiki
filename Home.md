@@ -91,7 +91,7 @@ The data includes
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
 <tr><td>9:00</td><td><a href=http://tracykteal.github.io/gapminder-spreadsheet/>Data organization in spreadsheets</a></td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
+<tr><td>10:45</td><td><a href=https://github.com/tracykteal/openrefine-gapminder/blob/gh-pages/00-starting-with-OpenRefine.md>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>
 Introduction to RStudio and R<br>
