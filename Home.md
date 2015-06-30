@@ -13,7 +13,7 @@ Etherpad: [https://datacarpentry.etherpad.mozilla.org/69](https://datacarpentry.
    1.2 [About](#about) <br>
    1.3 [Logistics](#logistics) <br>
    1.4 [Data and Materials](#materials)<br>
-   1.4 [Schedule](#schedule) <br>
+   1.5 [Schedule](#schedule) <br>
 2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
     2.2 [Workshop Survey](#surveys) <br>
