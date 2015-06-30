@@ -70,7 +70,15 @@ We'll work with this data as a spreadsheet and read it in to R and SQL. It is al
 [https://github.com/jennybc/gapminder](https://github.com/jennybc/gapminder)
 and there are some nice summary statistics and visualizations. 
 
-* [Spreadsheet lessons]
+**Downloading the data**  
+Download the data for this workshop from [ ]( )  
+The data includes
+* Messy spreadsheet data - 
+* Messy data for cleaning - 
+* Clean data for R and SQL - 
+
+**Lesson materials**
+* [Spreadsheet lessons](http://tracykteal.github.io/gapminder-spreadsheet/)
 * [OpenRefine lessons]
 * [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
 * [SQL lessons]
@@ -78,7 +86,7 @@ and there are some nice summary statistics and visualizations.
 ### Day 1
 <table>
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
-<tr><td>9:00</td><td>>Data organization in spreadsheets</td></tr>
+<tr><td>9:00</td><td><a href=http://tracykteal.github.io/gapminder-spreadsheet/>Data organization in spreadsheets</a></td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
