@@ -114,13 +114,16 @@ Introduction to RStudio and R<br>
 <table>
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
 <tr><td>8:45</td><td>Functions and plotting in R<br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
+- Review dataframes
 - <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot for Plotting</a>
+- <a href=http://www.cookbook-r.com/Graphs/>R Cookbook for Plotting</a>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a><br>
 </td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
+- <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
 <tr><td>10:45</td><td>Control flow, writing data and using plyr for subsetting<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/10-control-flow.html>Control flow - if, else, while, for</a><br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a><br>
+
 - <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a><br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/13-wrap-up.html>Wrap up</a><br>
 </td></tr>
