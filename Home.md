@@ -85,7 +85,7 @@ The data includes
 * [Spreadsheet lessons](http://tracykteal.github.io/gapminder-spreadsheet/)
 * [OpenRefine lessons](https://github.com/tracykteal/openrefine-gapminder/blob/gh-pages/00-starting-with-OpenRefine.md)
 * [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
-* [SQL lessons](https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md
+* [SQL lessons](https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md)
 
 <a name="schedule"></a>
 ### Day 1
