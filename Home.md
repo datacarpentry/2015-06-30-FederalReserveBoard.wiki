@@ -112,17 +112,16 @@ Introduction to RStudio and R<br>
 
 ### Day 2
 <table>
-<tr><td>8:30</td><td>Introducing Day 2</td></tr>
-<tr><td>8:45</td><td>Functions and plotting in R<br>
+<tr><td>9:00</td><td>Introducing Day 2</td></tr>
+<tr><td>9:10</td><td>Functions and plotting in R<br>
 - Review dataframes<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/08-plot-ggplot2.html>ggplot for Plotting</a><br>
 - <a href=http://www.cookbook-r.com/Graphs/>R Cookbook for Plotting</a><br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/11-writing-data.html>Writing data</a><br>
 </td></tr>
-<tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>
+<tr><td>10:20</td><td>Coffee</td></tr>
+<tr><td>10:40</td><td>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
-- Control flow, writing data and using plyr for subsetting<br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a><br>
 - R Shiny
 </td></tr>
