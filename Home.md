@@ -85,7 +85,7 @@ The data includes
 * [Spreadsheet lessons](http://tracykteal.github.io/gapminder-spreadsheet/)
 * [OpenRefine lessons](https://github.com/tracykteal/openrefine-gapminder/blob/gh-pages/00-starting-with-OpenRefine.md)
 * [R lessons](http://tracykteal.github.io/r-novice-gapminder/)
-* [SQL lessons]
+* [SQL lessons](https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md
 
 <a name="schedule"></a>
 ### Day 1
@@ -126,7 +126,7 @@ Introduction to RStudio and R<br>
 - R Shiny
 </td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td>SQL for data management
+<tr><td>1:00</td><td><a href=https://github.com/tracykteal/sql-gapminder/blob/gh-pages/sql.md>SQL for data management</a>
 </td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
 <tr><td>3:00</td><td>SQL, R and capstone</td></tr>
