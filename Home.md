@@ -123,7 +123,6 @@ Introduction to RStudio and R<br>
 <tr><td>10:45</td><td>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/07-functions.html>Functions</a><br>
 - Control flow, writing data and using plyr for subsetting<br>
-- <a href=http://tracykteal.github.io/r-novice-gapminder/10-control-flow.html>Control flow - if, else, while, for</a><br>
 - <a href=http://tracykteal.github.io/r-novice-gapminder/12-plyr.html>plyr for subsetting data</a><br>
 - R Shiny
 </td></tr>
