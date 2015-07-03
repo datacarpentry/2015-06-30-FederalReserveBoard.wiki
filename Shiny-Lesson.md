@@ -19,7 +19,9 @@ Shiny consists of two files, a ui.R and server.R, one is used to draw the webpag
 * Create your own copy of ui.R and shiny.R from the example and save them into your src directory.
 * Run your new shiny app by calling runApp.
 
-## replacing a plot with ggplot
+## ui.R
+
+Copy the following code to your ui.R file.
     
     library(shiny)
     gapminder <- read.csv('../data/gapminder-FiveYearData.csv')
@@ -75,3 +77,26 @@ Shiny consists of two files, a ui.R and server.R, one is used to draw the webpag
     
       ) #End sidebarlayout
     ))
+
+## server.R
+
+Copy the following code to your server.R file
+
+    library(shiny)
+    library(ggplot2)
+    library(plyr)
+
+    gapminder <- read.csv('../data/gapminder-FiveYearData.csv')
+    # Define server logic required to draw a histogram
+    shinyServer(function(input, output) {
+  
+      output$distPlot <- renderPlot({
+        # filter gapminde using the input$year and input$continent controls
+        plot <- ggplot(data=gapminder[gapminder$year > input$year[1] & gapminder$year < input$year[2] & gapminder$continent %in% input$continents,], aes(x=year,y=lifeExp,by=country,color=continent)) + geom_line()
+    
+        #
+        # We have to call print in order to transform our ggplot output into something which renderPlot expects
+        #
+        print(plot)
+      })
+    })
