@@ -2,7 +2,7 @@
 
 * Shiny overview: http://shiny.rstudio.com/tutorial/lesson1/
 * Repository containing the Shiny demo: https://github.com/msmorul/datacarpentry-shiny
-** Click the 'Download zip' link on the right-hand side of the page to get a local copy of the code.
+    Click the 'Download zip' link on the right-hand side of the page to get a local copy of the code.
 * Remember, if you are running / installing this demo on your own computer inside the fed, you will have to change your CRAN mirror settings. 
 
 ## Prepare and test environment
